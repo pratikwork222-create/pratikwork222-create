@@ -1,16 +1,27 @@
-## Hi there 👋
+# 💫 About Me:
+ Hi 👋, I'm Pratik Gajanan Pidurkar<br><br> Aspiring Java Full Stack Developer | Java | SQL | Spring Boot<br><br>I'm an Electronics and Telecommunication Engineering graduate passionate about software development and building real-world applications.<br><br>- 🔭 Currently working on Java Full Stack Development.<br>- 🌱 Learning Advanced Java, JDBC, Spring Boot, REST APIs and React.<br>- 💻 Interested in Java Development, Backend Development and Full Stack Development.<br>- 🗄️ Working with Oracle SQL, JDBC and database management.<br>- 🚀 Building practical projects to improve my programming and problem-solving skills.<br>- 🎯 Goal: To become a skilled Software Developer and contribute to real-world projects.<br>- 📍 Based in Hyderabad, India.<br><br>"One task at a time. One step closer to the goal."<br><br>Platform	URL<br>GitHub	https://github.com/pratikwork222-create<br>LinkedIn	https://www.linkedin.com/in/pratik-gajanan-pidurkar-426645233/<br><br><br><br><br>Technical skills<br>This is an important section for recruiters. Select the technologies you actually know or are currently learning.<br>Programming Languages<br>Java<br>JavaScript<br>SQL<br><br><br>Frontend Development<br>HTML5<br>CSS3<br>JavaScript<br>React<br>Bootstrap<br><br><br>Backend Development<br>Core Java<br>JDBC<br>Servlets<br>Spring Boot<br>REST API<br><br><br>Database<br>Oracle Database<br>SQL<br>PL/SQL<br><br><br>Tools<br>Eclipse<br>Spring Tool Suite<br>VS Code<br>Oracle SQL Developer<br>Git<br>GitHub<br>Postman<br><br><br>5. Projects section<br>Add your Bank Management System as your featured project.<br>🚀 Featured Projects<br>🏦 Bank Management System<br>A Java-based banking application developed using Java, JDBC, Oracle Database, Spring Boot and REST APIs.<br><br>Features:<br>- Customer Registration<br>- Account Creation<br>- Deposit Money<br>- Withdraw Money<br>- Fund Transfer<br>- Transaction History<br>- REST API Integration<br>- Database Connectivity using JDBC<br>Technologies: Java, JDBC, Oracle SQL, Spring Boot, REST API, HTML, CSS, JavaScript.<br><br>GitHub Repository: [Add your project repository URL here]<br><br><br><br><br>6. GitHub statistics<br>My recommendations for the GPRM options:<br>Feature	Recommendation<br>GitHub Stats	Enable<br>Most Used Languages	Enable<br>GitHub Streak	Enable<br>Visitor Counter	Enable<br>GitHub Trophies	Enable<br>Random Quote	Optional<br>Random Meme	Disable<br>Donation Links	Disable<br><br>Note: GitHub stats and language cards show actual GitHub activity. They may initially look limited if you have few public repositories.<br>7. Final profile design<br>I recommend this order for your generated README:<br>Hi 👋, I'm Pratik<br>Aspiring Java Full Stack Developer<br>Hyderabad, India<br>Java Developer<br>Spring Boot<br>SQL<br><br><br><br>About Me<br><br>Passionate about Java development, backend technologies and building real-world applications.<br><br>Technical Skills<br><br>Java · JDBC · Spring Boot · SQL · Oracle · HTML · CSS · JavaScript · React<br><br>Featured Projects<br><br>Bank Management System<br><br>GitHub Statistics<br><br>GitHub Stats · Top Languages · Streak
 
-<!--
-**pratikwork222-create/pratikwork222-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/pratik-gajanan-pidurkar-426645233/) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://www.youtube.com/@pratikpidurkar6445) [![Codepen](https://img.shields.io/badge/Codepen-000000?logo=codepen&logoColor=white)](https://codepen.io/https://codepen.io/Pratik930/pens/) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Pratik Gajanan Pidurkar) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pratikwork222@gmail.com) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=pratikwork222-create&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=pratikwork222-create&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=pratikwork222-create&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=pratikwork222-create&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=pratikwork222-create&limit=5&theme=dark&combine_all_yearly_contributions=true)
+
+---
+[![](https://komarev.com/ghpvc/?username=pratikwork222-create&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
